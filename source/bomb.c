@@ -62,13 +62,14 @@ void BombInteract()
     { // pick up bomb
         // Replace the bomb tile with a standard ground tile
         *data = (GROUND << tempXTile) | (*data & ~(0xF << tempXTile)); 
+        player->attr2 = KEY * 4;
         bombCount++;
     }
     else 
     { // place bomb
         // Replace the bomb tile with a standard ground tile
         *data = (BOMB << tempXTile) | (*data & ~(0xF << tempXTile)); 
-        //oam_init(obj_buffer, 128);
+        player->attr2 = DOOR * 4;
         bombCount--;
     }
 }
