@@ -112,11 +112,16 @@ void CopySpriteData()
     // bomb
     //memcpy(&tile_mem[4][BOMB * 4], bombTiles, bombTilesLen);
 
+    // key
+    memcpy(&tile_mem[4][KEY * 4], keyTiles, keyTilesLen);
     // player
     memcpy(&tile_mem[4][PLAYER * 4], playerTiles, playerTilesLen);
 
     // door
     memcpy(&tile_mem[4][DOOR * 4], doorTiles, doorTilesLen);
+
+    // locked door
+    memcpy(&tile_mem[4][LCKED_DOOR * 4], lockedDoorTiles, lockedDoorTilesLen);
 }
 
 

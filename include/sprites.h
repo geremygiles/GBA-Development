@@ -102,3 +102,53 @@ extern const unsigned short doorTiles[64];
 #endif // GRIT_DOOR_H
 
 //}}BLOCK(door)
+
+//{{BLOCK(key)
+
+//======================================================================
+//
+//	key, 16x16@4, 
+//	+ palette 16 entries, not compressed
+//	+ 4 tiles not compressed
+//	Total size: 32 + 128 = 160
+//
+//	Time-stamp: 2026-11-28, 21:36:34
+//	Exported by Cearn's GBA Image Transmogrifier, v0.8.3
+//	( http://www.coranac.com/projects/#grit )
+//
+//======================================================================
+
+#ifndef GRIT_KEY_H
+#define GRIT_KEY_H
+
+#define keyTilesLen 128
+extern const unsigned short keyTiles[64];
+
+#endif // GRIT_KEY_H
+
+//}}BLOCK(key)
+
+//{{BLOCK(lockedDoor)
+
+//======================================================================
+//
+//	lockedDoor, 16x16@4, 
+//	+ palette 16 entries, not compressed
+//	+ 4 tiles not compressed
+//	Total size: 32 + 128 = 160
+//
+//	Time-stamp: 2026-11-28, 21:49:43
+//	Exported by Cearn's GBA Image Transmogrifier, v0.8.3
+//	( http://www.coranac.com/projects/#grit )
+//
+//======================================================================
+
+#ifndef GRIT_LOCKEDDOOR_H
+#define GRIT_LOCKEDDOOR_H
+
+#define lockedDoorTilesLen 128
+extern const unsigned short lockedDoorTiles[64];
+
+#endif // GRIT_LOCKEDDOOR_H
+
+//}}BLOCK(lockedDoor)

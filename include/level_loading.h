@@ -19,6 +19,7 @@ Geremy Giles
 #define WALL        7
 #define PLAYER      8
 #define DOOR        9
+#define LCKED_DOOR  10
 #define LINE_DELIM  15
 
 // Current level

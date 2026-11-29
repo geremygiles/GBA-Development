@@ -128,6 +128,17 @@ void MovePlayer()
 // Check if a tile at a given row and bit-offset is a wall
 static inline int IsWall(int yIndex, int xIndex)
 {
+    if (xIndex > 28) 
+        {
+            xIndex = 0;
+            yIndex -= 1;
+        }
+    else if (xIndex < 0)
+    {
+        xIndex = 28;
+        yIndex += 1;
+    }
+
     int tile = (currentLevel[yIndex] >> xIndex) & 0xF;
     return (tile == WALL || tile == DSTRCT_WALL);
 }
