@@ -17,6 +17,7 @@ Geremy Giles
 
 #include "player_movement.h"
 
+#include "bomb.h"
 
 // Input data
 u32 __key_curr, __key_prev = 0;
@@ -63,7 +64,7 @@ int main()
         
         readInput();
 
-        // if (key_down(KEY_A)) { player->attr0 = ATTR0_HIDE; }
+        if (key_down(KEY_A)) { BombInteract(); }
 
         MovePlayer();
 
@@ -73,6 +74,8 @@ int main()
 
     return 0;
 }
+
+
 
 void LoadNextLevel()
 {
@@ -103,6 +106,9 @@ void CopySpriteData()
     // walls
     memcpy(&tile_mem[4][WALL * 4], wallStandardTiles, wallStandardTilesLen);
     // memcpy(obj_pal_mem[7], groundPal, groundPalLen);
+
+    // bomb
+    memcpy(&tile_mem[4][BOMB * 4], bombTiles, bombTilesLen);
 
     // player
     memcpy(&tile_mem[4][PLAYER * 4], playerTiles, playerTilesLen);

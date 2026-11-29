@@ -9,6 +9,9 @@
 // Player speed 
 const u32 playerMoveSpeed = 1;
 
+// Player current direction
+int facingDirection = RIGHT;
+
 // Player position
 int playerX = 0; 
 int playerY = 0;
@@ -49,6 +52,10 @@ void MovePlayer()
 
     // Check the intended movement against the tiles in that area
     CheckCollision(&deltaX, &deltaY);
+
+    // Update player direction
+    if (tri_bool_horz() != 0) facingDirection = 2 + tri_bool_horz();
+    else if (tri_bool_vert() != 0) facingDirection = 1 + tri_bool_vert();
 
     // Apply to postion
     playerX += deltaX; 

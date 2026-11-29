@@ -6,6 +6,13 @@
 extern int xTileIndex;
 extern int yTileIndex;
 
+enum eDirections
+{
+    UP, LEFT, DOWN, RIGHT
+};
+
+extern int facingDirection;
+
 void GetPlayerStartPos();
 void MovePlayer();
 

@@ -143,6 +143,7 @@ inline int tri_bool_vert()
 }
 
 
+
 /// DRAWING FUNCTIONS
 
 // Draw a pixel to the screen

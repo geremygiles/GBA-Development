@@ -109,3 +109,32 @@ extern const unsigned short doorPal[16];
 #endif // GRIT_DOOR_H
 
 //}}BLOCK(door)
+
+
+//{{BLOCK(bomb)
+
+//======================================================================
+//
+//	bomb, 16x16@4, 
+//	+ palette 16 entries, not compressed
+//	+ 4 tiles not compressed
+//	Total size: 32 + 128 = 160
+//
+//	Time-stamp: 2026-11-23, 19:01:33
+//	Exported by Cearn's GBA Image Transmogrifier, v0.8.3
+//	( http://www.coranac.com/projects/#grit )
+//
+//======================================================================
+
+#ifndef GRIT_BOMB_H
+#define GRIT_BOMB_H
+
+#define bombTilesLen 128
+extern const unsigned short bombTiles[64];
+
+#define bombPalLen 32
+extern const unsigned short bombPal[16];
+
+#endif // GRIT_BOMB_H
+
+//}}BLOCK(bomb)
