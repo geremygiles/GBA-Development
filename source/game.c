@@ -99,16 +99,18 @@ void LoadNextLevel()
 
 void CopySpriteData()
 {
+    // tile palette
+    memcpy(obj_pal_mem, tilePal, tilePalLen);
+    
     // normal ground
     memcpy(&tile_mem[4][GROUND * 4], groundTiles, groundTilesLen);
-    memcpy(obj_pal_mem, groundPal, groundPalLen);
-
+    
     // walls
     memcpy(&tile_mem[4][WALL * 4], wallStandardTiles, wallStandardTilesLen);
     // memcpy(obj_pal_mem[7], groundPal, groundPalLen);
 
     // bomb
-    memcpy(&tile_mem[4][BOMB * 4], bombTiles, bombTilesLen);
+    //memcpy(&tile_mem[4][BOMB * 4], bombTiles, bombTilesLen);
 
     // player
     memcpy(&tile_mem[4][PLAYER * 4], playerTiles, playerTilesLen);

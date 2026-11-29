@@ -37,7 +37,7 @@ u16 CreateTiles(u32 *data, u16 startIndex, int wordIndex)
 
             // Set tile ID and palette ID
             u32 tileID = tileData * 4; // 4 tiles per obj
-            u32 paletteID = 0;
+            u32 paletteID = PAL_0;
             
             // Set Attribute 0: Y-coord, gfx, and shape
             player->attr0 = ATTR0_SQUARE;
@@ -65,7 +65,7 @@ u16 CreateTiles(u32 *data, u16 startIndex, int wordIndex)
 
             // Set tile ID and palette ID
             u32 tileID = tileData * 4; // 4 tiles per obj
-            u32 paletteID = 0;
+            u32 paletteID = PAL_1;
             
             // Set Attribute 0: Y-coord, gfx, and shape
             tileObj->attr0 = ATTR0_SQUARE;

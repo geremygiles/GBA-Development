@@ -13,6 +13,10 @@ enum eDirections
 
 extern int facingDirection;
 
+#define NO_FLIP   0x0000
+#define H_FLIP    0x1000
+#define FLIP_MASK 0x1000
+
 void GetPlayerStartPos();
 void MovePlayer();
 

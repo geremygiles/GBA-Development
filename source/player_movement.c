@@ -12,6 +12,8 @@ const u32 playerMoveSpeed = 1;
 // Player current direction
 int facingDirection = RIGHT;
 
+int flip = 0;
+
 // Player position
 int playerX = 0; 
 int playerY = 0;
@@ -97,6 +99,11 @@ void MovePlayer()
         yTileIndex -= 2;
     }
 
+    // Sprite flipping
+    if (deltaX < 0) flip = H_FLIP;
+    else if (deltaX > 0) flip = NO_FLIP;
+
+    player->attr1 = (player->attr1 & ~FLIP_MASK) | (flip & FLIP_MASK);
 
     // Screen looping
     // clamp the positions before applying to object

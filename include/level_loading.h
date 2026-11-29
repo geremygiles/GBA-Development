@@ -30,4 +30,8 @@ void LoadLevel(const unsigned int *levelToLoad);
 // Create tiles for the specified data
 u16 CreateTiles(u32 *data, u16 startIndex, int wordIndex);
 
+// Palette indices
+#define PAL_0 0x0000
+#define PAL_1 0x1000
+
 #endif

@@ -1,0 +1,20 @@
+{
+  "configurations": [
+    {
+      "inheritEnvironments": [
+        "mingw_64"
+      ],
+      "name": "GBA-devkitARM",
+      "includePath": [
+        "${env.INCLUDE}",
+        "${workspaceRoot}\\**",
+        "${workspaceRoot}\\**", 
+        "${workspaceRoot}\\source",
+        "${workspaceRoot}\\include",
+        "C:\\devkitPro\\libtonc\\include",
+        "C:\\devkitPro\\devkitARM\\arm-none-eabi\\include
+      ],
+      "intelliSenseMode": "linux-gcc-arm"
+    }
+  ]
+}
