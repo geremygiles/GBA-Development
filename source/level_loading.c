@@ -100,10 +100,11 @@ unsigned int currentLevel[20] __attribute__((aligned(4))) = {0};
 void LoadLevel(const unsigned int *levelToLoad) 
 {
 
-
     memcpy(currentLevel, levelToLoad, sizeof(currentLevel));
 
-    tileX = 0, tileY = 0;
+    oam_init(obj_buffer, 128);
+
+    tileX = 0, tileY = -TILE_SIZE; // account for first line delimeter
 
     u16 index = 1; // offset to avoid overwriting files
     for (int ii = 0; ii < 20; ii++) 

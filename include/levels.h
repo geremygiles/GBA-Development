@@ -8,8 +8,10 @@ typedef unsigned int LEVEL;
 
 // List of all levels in order
 extern const int levelCount;
-extern const LEVEL* levels[2];
+extern const LEVEL* levels[3];
 
 extern const LEVEL level0[20];
 
 extern const LEVEL level1[20];
+
+extern const LEVEL level2[20];
