@@ -242,3 +242,8 @@ void CheckCollision(int *deltaX, int *deltaY)
         }
     }
 }
+
+void HidePlayer() 
+{
+    player->attr0 = (player->attr0 & ~ATTR0_HIDE) | (ATTR0_HIDE);
+}

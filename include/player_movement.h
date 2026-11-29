@@ -22,4 +22,6 @@ void MovePlayer();
 
 void CheckCollision(int *deltaX, int *deltaY);
 
+void HidePlayer();
+
 #endif
