@@ -18,6 +18,7 @@ Geremy Giles
 #include "player_movement.h"
 
 #include "bomb.h"
+#include "key.h"
 
 // Input data
 u32 __key_curr, __key_prev = 0;
@@ -27,6 +28,9 @@ OBJ_ATTR obj_buffer[128];
 
 // Player reference
 OBJ_ATTR *player = &obj_buffer[0];
+
+// Door reference
+OBJ_ATTR *door = &obj_buffer[0];
 
 // Current level index
 int levelIndex = -1;
@@ -64,7 +68,7 @@ int main()
         
         readInput();
 
-        if (key_down(KEY_A)) { BombInteract(); }
+        if (key_down(KEY_A)) { PickupKey(); }
 
         MovePlayer();
 

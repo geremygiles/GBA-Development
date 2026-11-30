@@ -8,7 +8,7 @@ Rev 11/21/2026
 
 const LEVEL level0[20] __attribute__((aligned(4))) =
 {
-    0xF7777777,0x77777777,
+    0xF0000000,0x00000000,
     0xF0000000,0x00000000,
     0xF0000000,0x00000000,
     0xF0077777,0x77777700,
@@ -49,6 +49,21 @@ const LEVEL level2[20] __attribute__((aligned(4))) =
     
 };
 
+const LEVEL level3[20] __attribute__((aligned(4))) =
+{
+    0xF0000000,0x00777000,
+    0xF0000000,0x00767000,
+    0xF0777777,0x77737700,
+    0xF07A8733,0x33333700,
+    0xF0773733,0x33333700,
+    0xF0073733,0x33333700,
+    0xF0073337,0x77777700,
+    0xF0007770,0x00000000,
+    0xF0000000,0x00000000,
+    0xF0000000,0x00000000,
+    
+};
 
-const int levelCount = 3;
-const LEVEL * levels[3] =  { level0, level1, level2 };
+
+const int levelCount = 4;
+const LEVEL * levels[4] =  { level0, level1, level2, level3 };

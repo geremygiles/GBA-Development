@@ -9,6 +9,7 @@ Geremy Giles
 #include "toolkit.h"
 #include "tile_rendering.h"
 #include "player_movement.h"
+#include "key.h"
 #include <stdint.h>
 #include <string.h>
 
@@ -76,7 +77,19 @@ u16 CreateTiles(u32 *data, u16 startIndex, int wordIndex)
             tileObj->attr1 = (tileObj->attr1 & ~XPOS_MASK) | (tileX & XPOS_MASK);
 
             tileObj->attr2 = (tileID | paletteID); // Set attribute 2: Tile ID, Z Order, and color palette
-        
+            
+            // Check if door
+            if (tileData == DOOR || tileData == LCKED_DOOR) 
+            {
+                door = tileObj;
+                doorX = offset;
+                doorY = wordIndex;
+            }
+
+            // Check if key
+
+            if (tileData == KEY) key = tileObj;
+
             tilesProcessed++; // count tiles processed
             tileX += TILE_SIZE;
         }

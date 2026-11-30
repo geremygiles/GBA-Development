@@ -10,6 +10,9 @@ extern OBJ_ATTR obj_buffer[128];
 // Player reference
 extern OBJ_ATTR *player;
 
+// Door reference
+extern OBJ_ATTR *door;
+
 extern int objCount;
 
 extern int levelIndex;
