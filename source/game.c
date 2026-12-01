@@ -68,6 +68,10 @@ int main()
         
         readInput();
 
+        // Check for level reloads
+        if (key_down(KEY_START)) { RestartGame(); }
+        if (key_down(KEY_SELECT)) { RestartLevel(); }
+
         if (key_down(KEY_A)) { PickupKey(); }
 
         MovePlayer();
@@ -95,10 +99,23 @@ void LoadNextLevel()
     }
     else 
     {
-        // Hide all sprites
-        oam_init(obj_buffer, 128);
+        // Restart the game
+        RestartGame();
     }
     
+}
+
+void RestartGame() 
+{
+    // Current level index
+    levelIndex = -1;
+    LoadNextLevel();
+}
+
+void RestartLevel()
+{
+    LoadLevel(levels[levelIndex]);
+    GetPlayerStartPos();
 }
 
 void CopySpriteData()

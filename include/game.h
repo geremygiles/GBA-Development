@@ -21,4 +21,8 @@ void CopySpriteData();
 
 void LoadNextLevel();
 
+void RestartGame();
+
+void RestartLevel();
+
 #endif
